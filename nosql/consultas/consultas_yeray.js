@@ -1,38 +1,25 @@
 use("AthleCare");
 
-// 1: Alertas biometricas pendientes de atencion
+// consulta 1: Promedio de sueño, esfuerzo y HRV por disciplina deportiva
 db.registro_biometrico.aggregate([
   {
-    $unwind: "$alertas"
-  },
-  {
-    $match: {
-      "alertas.estado_atencion": "PENDIENTE"
-    }
-  },
-  {
-    $project: {
-      _id: 0,
-      nombres: "$deportista.nombres",
-      apellidos: "$deportista.apellidos",
-      disciplina: "$deportista.disciplina",
-      fecha_registro: 1,
-      nivel_dolor: 1,
-      hrv_ms: 1,
-      tipo_alerta: "$alertas.tipo_alerta",
-      nivel_riesgo: "$alertas.nivel_riesgo",
-      mensaje: "$alertas.mensaje",
-      fecha_emision: "$alertas.fecha_emision"
+    $group: {
+      _id: "$deportista.disciplina",
+      total_registros: { $sum: 1 },
+      promedio_horas_sueno: { $avg: "$horas_sueno" },
+      promedio_rpe: { $avg: "$rpe" },
+      promedio_hrv: { $avg: "$hrv_ms" }
     }
   },
   {
     $sort: {
-      fecha_emision: -1
+      promedio_rpe: -1
     }
   }
 ]);
 
-// 2: Total de ejercicios y series por categoría en protocolos activos
+
+// consulta 2: Total de ejercicios y series por categoría en protocolos activos
 db.lesion.aggregate([
   {
     $match: {
