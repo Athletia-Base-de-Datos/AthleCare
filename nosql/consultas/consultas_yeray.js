@@ -1,4 +1,3 @@
-use("AthleCare");
 
 // consulta 1: Promedio de sueño, esfuerzo y HRV por disciplina deportiva
 db.registro_biometrico.aggregate([
