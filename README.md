@@ -33,18 +33,21 @@ AthleCare/
 │   ├── 01_creacion_tablas.sql
 │   ├── 02_insertar_datos.sql
 │   └── consultas/
+│       ├── consultas_josue.sql
 │       ├── consultas_fabiana.sql
-│       ├── consultas_jose.sql
 │       ├── consultas_cesar.sql
 │       ├── consultas_micaela.sql
 │       └── consultas_yeray.sql
 ├── nosql/
-└── consultas/
-│       ├── consultas_fabiana.sql
-│       ├── consultas_jose.sql
-│       ├── consultas_cesar.sql
-│       ├── consultas_micaela.sql
-│       └── consultas_yeray.sql
+│   ├── 01_creacion_colecciones.js
+│   ├── 02_insertar_datos.js
+│   └── consultas/
+│       ├── consultas_jose.js
+│       ├── consultas_fabiana.js
+│       ├── consultas_cesar.js
+│       ├── consultas_micaela.js
+│       └── consultas_yeray.js
+
 └── README.md
 ```
 
@@ -75,8 +78,4 @@ AthleCare/
 | César Mirano | `feature/consultas-cesar` | Desarrollo de consultas SQL |
 
 
-Cada integrante desarrolla sus consultas en su propia rama, manteniendo una organización individual del trabajo.
-
-## Organización de ramas
-
-Para el control de versiones y la colaboración del equipo se utiliza un flujo de trabajo basado
+Cada integrante desarrolla 3 consultas en la base de datos sql y 2 consultas en la base nosql
