@@ -29,7 +29,7 @@ GROUP BY
 ORDER BY carga_interna_total DESC;
 GO
 
--- consulta 2: mostrat nivel de riesgo y estado de atencion
+-- consulta 2: mostrar nivel de riesgo y estado de atencion
 SELECT
 u.nombres,
 u.apellidos,
