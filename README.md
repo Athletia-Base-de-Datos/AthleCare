@@ -38,8 +38,13 @@ AthleCare/
 │       ├── consultas_cesar.sql
 │       ├── consultas_micaela.sql
 │       └── consultas_yeray.sql
-├── docs/
 ├── nosql/
+└── consultas/
+│       ├── consultas_fabiana.sql
+│       ├── consultas_jose.sql
+│       ├── consultas_cesar.sql
+│       ├── consultas_micaela.sql
+│       └── consultas_yeray.sql
 └── README.md
 ```
 
