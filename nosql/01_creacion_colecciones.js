@@ -41,7 +41,7 @@ db.createCollection("registro_biometrico", {
           bsonType: "array",
           items: {
             bsonType: "object",
-            required: ["id_alerta", "tipo_alerta", "nivel_riesgo", "mensaje", "estado_atencion"],
+            required: ["id_alerta", "tipo_alerta", "nivel_riesgo", "mensaje", "fecha_emision", "estado_atencion"],
             properties: {
               id_alerta: { bsonType: "int", minimum: 1 },
               id_especialista: { bsonType: ["int", "null"] },
